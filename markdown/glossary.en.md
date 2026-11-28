@@ -37,6 +37,7 @@
 - [Anomaly](https://en.wikipedia.org/wiki/Anomaly): 7.4.3 Model Improvement and Update
 - [Anomaly detection](https://en.wikipedia.org/wiki/Anomaly_detection): 7.3.1.3 Statistical Inference
 - [Anecdotal evidence](https://en.wikipedia.org/wiki/Anecdotal_evidence): 6.2.1 Scientific method
+- [Ansatz](https://en.wikipedia.org/wiki/Ansatz): 3.4.2.1 Proof theory
 - [API](https://en.wikipedia.org/wiki/API): 10.3.2 Software
 - [Appeal to tradition](https://en.wikipedia.org/wiki/Appeal_to_tradition): 9.4.3 Bias, Fallacy, and Sophism
 - [Applied mathematics](https://en.wikipedia.org/wiki/Applied_mathematics): 3.4.5 Areas of mathematics (Reference)
@@ -183,6 +184,7 @@
 - [Complex system](https://en.wikipedia.org/wiki/Complex_system): 7.5 Examples of Applied Fields of Mathematical Models
 - [Complexity](https://en.wikipedia.org/wiki/Complexity): 5.6 Understanding and Operation of Systems, 7.4.1.6 Limitations of Data and Models
 - [Complexity class](https://en.wikipedia.org/wiki/Complexity_class): 10.2.5 Computational Complexity Theory
+- [Computability theory](https://en.wikipedia.org/wiki/Computability_theory): 3.4.2.2 Proof Techniques
 - [Computation](https://en.wikipedia.org/wiki/Computation): 4.3.2 Operations and Procedures, 10.2.2 Computational Model
 - [Computational complexity theory](https://en.wikipedia.org/wiki/Computational_complexity_theory): 10.2.5 Computational Complexity Theory
 - [Computer](https://en.wikipedia.org/wiki/Computer): 10.2.1 Computer
@@ -201,6 +203,7 @@
 - [Confounding](https://en.wikipedia.org/wiki/Confounding): 6.3.5 Relationship between Factor (Group) A and Result (Group) B, 7.4.1.6 Limitations of Data and Models
 - [Confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix): 7.4.1.3 Indicators of Classification Performance
 - [Cognitive bias](https://en.wikipedia.org/wiki/Cognitive_bias)1.3.3 Consciousness, Cognition, and Emotion, 7.4.2.2 Bias and Distortion
+- [Conjecture](https://en.wikipedia.org/wiki/Conjecture): 3.4.2.1 Proof theory
 - [Conjunction (grammar)](https://en.wikipedia.org/wiki/Conjunction_(grammar)): 8.4.2 Expressive Techniques
 - [Connection (mathematics)](https://en.wikipedia.org/wiki/Connection_(mathematics)): 3.4.5 Areas of mathematics (Reference)
 - [Connectionism](https://en.wikipedia.org/wiki/Connectionism): 10.4.1 Symbolic AI and Connectionism
@@ -412,6 +415,7 @@
 - [Folksonomy](https://en.wikipedia.org/wiki/Folksonomy): 2.4.3 Bottom-Up Approach
 - [Formal grammar](https://en.wikipedia.org/wiki/Formal_grammar): 10.2.2 Computational Model
 - [Formal language](https://en.wikipedia.org/wiki/Formal_language): 10.2.2 Computational Model
+- [Formal proof](https://en.wikipedia.org/wiki/Formal_proof): 3.4.2.1 Proof theory
 - [Formal science](https://en.wikipedia.org/wiki/Formal_science): 6.2.1 Scientific Method
 - [Formal verification](https://en.wikipedia.org/wiki/Formal_verification): 6.2.3 Foundation of Hypothesis Building
 - [Formula](https://en.wikipedia.org/wiki/Formula): 3.4.1.1 Formal system, 8.4.2 Expressive Techniques
@@ -517,6 +521,7 @@
 - [Integral transform](https://en.wikipedia.org/wiki/Integral_transform): 3.5.2 Operation (mathematics) and Operator (physics)
 - [Integrated circuit](https://en.wikipedia.org/wiki/Integrated_circuit): 10.3.1 Computer hardware
 - [Intentionality](https://en.wikipedia.org/wiki/Intentionality): 9.2.4 Determining Priority
+- [Interaction \(disambiguation\)](https://en.wikipedia.org/wiki/Interaction): 5.2 Structure of a System
 - [Interest](https://en.wikipedia.org/wiki/Interest): 8.3.1 Value (economics)
 - [International System of Units](https://en.wikipedia.org/wiki/International_System_of_Units): 6.3.3 Quantities (Reference)
 - [Internet](https://en.wikipedia.org/wiki/Internet): 10.3.3 Network and Security
@@ -587,6 +592,7 @@
 - [Logic gate](https://en.wikipedia.org/wiki/Logic_gate): 3.2.2 Logic, 10.3.1 Computer hardware
 - [Logic programming](https://en.wikipedia.org/wiki/Logic_programming): 10.2.2 Computational Model
 - [Logical connective](https://en.wikipedia.org/wiki/Logical_connective): 3.2.2 Logic, 3.5.2 Operation (mathematics) and Operator (physics)
+- [Logical equivalence](https://en.wikipedia.org/wiki/Logical_equivalence): 3.3.1.3 Relationships of Propositions, 3.4.2.2 Proof Techniques
 - [Logical thinking](https://en.wikipedia.org/wiki/Logical_reasoning): 8.4.2 Expressive Techniques, 9.2.3 Framework for Information Sharing and Judgment
 - [Logical truth](https://en.wikipedia.org/wiki/Logical_truth): 4.2.2 Analytical Causality
 - [Logos](https://en.wikipedia.org/wiki/Logos): 1.4 Concept
@@ -606,7 +612,9 @@
 - [Mass](https://en.wikipedia.org/wiki/Mass): 6.3.3 Quantities (Reference)
 - [Materials informatics](https://en.wikipedia.org/wiki/Materials_informatics): 7.5 Examples of Applied Fields of Mathematical Models
 - [Mathematical finance](https://en.wikipedia.org/wiki/Mathematical_finance): 7.5 Examples of Applied Fields of Mathematical Models
+- [Mathematical induction](https://en.wikipedia.org/wiki/Mathematical_induction): 3.4.2.2 Proof Techniques
 - [Mathematical model](https://en.wikipedia.org/wiki/Mathematical_model): 7.2.2 Typology by Model Construction Procedure
+- [Mathematical object](https://en.wikipedia.org/wiki/Mathematical_object): 3.4.2.1 Proof theory, 3.4.5 Areas of mathematics (Reference)
 - [Mathematical optimization](https://en.wikipedia.org/wiki/Mathematical_optimization): 3.4.5 Areas of mathematics (Reference)
 - [Mathematics of paper folding](https://en.wikipedia.org/wiki/Mathematics_of_paper_folding): 3.4.5 Areas of mathematics (Reference)
 - [Matrix management](https://en.wikipedia.org/wiki/Matrix_management): 5.2 Structure of a System
@@ -658,6 +666,7 @@
 - [Natural experiment](https://en.wikipedia.org/wiki/Natural_experiment): 6.3.4 Search Space and Data Sampling Design
 - [Natural number](https://en.wikipedia.org/wiki/Natural_number): 3.5.1 Number
 - [Natural science](https://en.wikipedia.org/wiki/Natural_science): 6.2.1 Scientific Method
+- [Necessity and sufficiency](https://en.wikipedia.org/wiki/Necessity_and_sufficiency): 3.4.2.2 Proof Techniques
 - [Negative feedback](https://en.wikipedia.org/wiki/Negative_feedback): 5.4 Order and Stability
 - [Negentropy](https://en.wikipedia.org/wiki/Negentropy): 5.4 Fluctuation and Evolution
 - [Negotiation](https://en.wikipedia.org/wiki/Negotiation): 7.3.4 Optimization and Strategy Models, 9.2.1 Formats, 9.3.2 Handling Opposing Opinions
@@ -791,6 +800,9 @@
 - [Productivity](https://en.wikipedia.org/wiki/Productivity): 6.5.2 Production management
 - [Programming language](https://en.wikipedia.org/wiki/Programming_language): 10.3.2 Software
 - [Programming paradigm](https://en.wikipedia.org/wiki/Programming_paradigm): 10.3.2 Software
+- [Proof by contradiction](https://en.wikipedia.org/wiki/Proof_by_contradiction): 3.4.2.2 Proof Techniques
+- [Proof by contrapositive](https://en.wikipedia.org/wiki/Proof_by_contrapositive): 3.4.2.2 Proof Techniques
+- [Proof by infinite descent](https://en.wikipedia.org/wiki/Proof_by_infinite_descent) 3.4.2.2 Proof Techniques
 - [Proof of concept](https://en.wikipedia.org/wiki/Proof_of_concept): 6.5.1 Development
 - [Propaganda](https://en.wikipedia.org/wiki/Propaganda): 9.4.3 Bias, Fallacy, and Sophism
 - [Propensity score matching](https://en.wikipedia.org/wiki/Propensity_score_matching): 7.3.2 Causal Inference
@@ -801,6 +813,7 @@
 - [Prototype](https://en.wikipedia.org/wiki/Prototype): 6.5.1 Development
 - [Prototype theory](https://en.wikipedia.org/wiki/Prototype_theory): 2.4.6 Definition
 - [Pseudorandom number generator](https://en.wikipedia.org/wiki/Pseudorandom_number_generator): 7.2.2 Typology by Model Construction Procedure, 6.3.4 Search Space and Data Sampling Design
+- [PSPACE](https://en.wikipedia.org/wiki/PSPACE): 10.2.5 Computational Complexity Theory
 - [Psychological manipulation](https://en.wikipedia.org/wiki/Psychological_manipulation): 4.3.1 Change in Events, 9.4.3 Bias, Fallacy, and Sophism
 - [Public-key cryptography](https://en.wikipedia.org/wiki/Public-key_cryptography): 10.3.3 Network and Security
 - [Publication bias](https://en.wikipedia.org/wiki/Publication_bias): 6.4.4.4 Data Evaluation and Preprocessing
@@ -845,6 +858,7 @@
 - [Recall (memory)](https://en.wikipedia.org/wiki/Recall_(memory)): 1.2.3.3 Retrieval and Recall
 - [Receiver operating characteristic](https://en.wikipedia.org/wiki/Receiver_operating_characteristic): 7.4.1.3 Indicators of Classification Performance
 - [Reciprocal lattice](https://en.wikipedia.org/wiki/Reciprocal_lattice): 3.5.2 Operation (mathematics) and Operator (physics)
+- [Recursion](https://en.wikipedia.org/wiki/Recursion): 3.4.2.2 Proof Techniques
 - [Reduction (complexity)](https://en.wikipedia.org/wiki/Reduction_(complexity)): 10.2.5 Computational Complexity Theory
 - [Reductionism](https://en.wikipedia.org/wiki/Reductionism): 5.5 Analytical Approach
 - [Regression analysis](https://en.wikipedia.org/wiki/Regression_analysis): 7.3.1.3 Statistical Inference

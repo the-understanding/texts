@@ -34,6 +34,7 @@
 - [P\-hacking](https://en.wikipedia.org/?title=P-hacking&redirect=no)：7.4.2.2 バイアスと歪み
 - [PDCAサイクル](https://ja.wikipedia.org/wiki/PDCA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB)：6.5.2 生産管理
 - [PREP法](https://ja.wikipedia.org/wiki/PREP%E6%B3%95)：8.4.2 表現技法
+- [PSPACE](https://ja.wikipedia.org/wiki/PSPACE)：10.2.5 計算複雑性理論
 - [p値](https://ja.wikipedia.org/wiki/P%E5%80%A4)：7.3.1.3 推計統計学
 - [QC七つ道具](https://ja.wikipedia.org/wiki/QC%E4%B8%83%E3%81%A4%E9%81%93%E5%85%B7)：6.5.3 品質管理
 - [Randomized experiment](https://en.wikipedia.org/wiki/Randomized_experiment)：6.3.4 探索空間・データサンプリングの設計
@@ -78,6 +79,7 @@
 - [インタビュー](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC)：6.2.2 実証研究
 - [インダストリアル・エンジニアリング](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%80%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%83%BB%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0)：6.5.2 生産管理
 - [インフォーマル・グループ](https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)：5.2 システムの構成
+- [Category:インタラクション](https://ja.wikipedia.org/wiki/Category:%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3)：5.2 システムの構成
 
 - [ウェルビーイング](https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A7%E3%83%AB%E3%83%93%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0)：8.3.3 社会的価値
 - [ウォーターフォール・モデル](https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%A2%E3%83%87%E3%83%AB)：4.3.3 計画、6.5.1 開発
@@ -544,7 +546,7 @@
 - [過剰適合](https://ja.wikipedia.org/wiki/%E9%81%8E%E5%89%B0%E9%81%A9%E5%90%88)：7.4.1.2 予測誤差の指標、7.4.1.5 モデル選択・複雑性
 - [数](https://ja.wikipedia.org/wiki/%E6%95%B0)：3.5.1 数
 - [数の暴力](https://ja.wikipedia.org/wiki/%E6%95%B0%E3%81%AE%E6%9A%B4%E5%8A%9B)：9.4.1 意見の違い
-- [仮設 \(数学\)](https://ja.wikipedia.org/wiki/%E4%BB%AE%E8%A8%AD_(%E6%95%B0%E5%AD%A6))：3.4.2.1 数学基礎論
+- [仮設 \(数学\)](https://ja.wikipedia.org/wiki/%E4%BB%AE%E8%A8%AD_(%E6%95%B0%E5%AD%A6))：3.4.2.1 証明論
 - [仮説](https://ja.wikipedia.org/wiki/%E4%BB%AE%E8%AA%AC)：6.2.2 実証研究、6.2.3 仮説構築の基盤、6.2.4 仮説検証の手順
 - [仮説演繹法](https://ja.wikipedia.org/wiki/%E4%BB%AE%E8%AA%AC%E6%BC%94%E7%B9%B9%E6%B3%95)：3.3.2.1 推論の基本形式、6.2.3 仮説構築の基盤
 - [仮説検定](https://ja.wikipedia.org/wiki/%E4%BB%AE%E8%AA%AC%E6%A4%9C%E5%AE%9A)：7.3.1.3 推計統計学
@@ -987,7 +989,7 @@
 - [数学基礎論](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A4%8E%E8%AB%96)：3.4.1.2 数学基礎論、3.4.2.1 数学基礎論
 - [数学的帰納法](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6%E7%9A%84%E5%B8%B0%E7%B4%8D%E6%B3%95)：3.4.2.2 証明技法
 - [数学的構造](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6%E7%9A%84%E6%A7%8B%E9%80%A0)：3.4 数学的構造
-- [数学的対象](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6%E7%9A%84%E5%AF%BE%E8%B1%A1)：3.4.5 数学の諸分野（参考）
+- [数学的対象](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%AD%A6%E7%9A%84%E5%AF%BE%E8%B1%A1)：3.4.2.1 証明論、3.4.5 数学の諸分野（参考）
 - [数式](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%BC%8F)：8.4.2 表現技法
 - [数値解析](https://ja.wikipedia.org/wiki/%E6%95%B0%E5%80%A4%E8%A7%A3%E6%9E%90)：3.4.5 数学の諸分野（参考）、7.2.2 モデルの構築手順による類型、10.2.3 アルゴリズム
 - [数理最適化](https://ja.wikipedia.org/wiki/%E6%95%B0%E7%90%86%E6%9C%80%E9%81%A9%E5%8C%96)：3.4.5 数学の諸分野（参考）
@@ -1178,7 +1180,7 @@
 - [同一性](https://ja.wikipedia.org/wiki/%E5%90%8C%E4%B8%80%E6%80%A7)：3.2.2 論理学
 - [同型写像](https://ja.wikipedia.org/wiki/%E5%90%8C%E5%9E%8B%E5%86%99%E5%83%8F)：3.4.3.3 写像
 - [同型定理](https://ja.wikipedia.org/wiki/%E5%90%8C%E5%9E%8B%E5%AE%9A%E7%90%86)：3.4.3.3 写像
-- [同値](https://ja.wikipedia.org/wiki/%E5%90%8C%E5%80%A4)：3.3.1.3 命題の関係性、3.4.2.1 数学基礎論
+- [同値](https://ja.wikipedia.org/wiki/%E5%90%8C%E5%80%A4)：3.3.1.3 命題の関係性、3.4.2.2 証明技法
 - [同値関係](https://ja.wikipedia.org/wiki/%E5%90%8C%E5%80%A4%E9%96%A2%E4%BF%82)：3.4.3.2 二項関係
 - [同調圧力](https://ja.wikipedia.org/wiki/%E5%90%8C%E8%AA%BF%E5%9C%A7%E5%8A%9B)：9.4.3 バイアス・誤謬・詭弁
 - [同定](https://ja.wikipedia.org/wiki/%E5%90%8C%E4%B8%80%E6%80%A7)：2.2.1 差異の抽出による個別化
@@ -1266,7 +1268,7 @@
 - [非線形性](https://ja.wikipedia.org/wiki/%E9%9D%9E%E7%B7%9A%E5%BD%A2%E6%80%A7)：3.4.5 数学の諸分野（参考）、5.4 変動・発展
 - [非線形物理学](https://ja.wikipedia.org/wiki/%E9%9D%9E%E7%B7%9A%E5%BD%A2%E7%89%A9%E7%90%86%E5%AD%A6)：7.2.2 モデルの構築手順による類型
 - [必然性](https://ja.wikipedia.org/wiki/%E5%BF%85%E7%84%B6%E6%80%A7)：4.2.2 分析的因果性
-- [必要十分条件](https://ja.wikipedia.org/wiki/%E5%BF%85%E8%A6%81%E5%8D%81%E5%88%86%E6%9D%A1%E4%BB%B6)：3.4.2.1 数学基礎論
+- [必要十分条件](https://ja.wikipedia.org/wiki/%E5%BF%85%E8%A6%81%E5%8D%81%E5%88%86%E6%9D%A1%E4%BB%B6)：3.4.2.2 証明技法
 - [非平衡熱力学](https://ja.wikipedia.org/wiki/%E7%86%B1%E5%8A%9B%E5%AD%A6#%E9%9D%9E%E5%B9%B3%E8%A1%A1%E7%86%B1%E5%8A%9B%E5%AD%A6)：4.3.1 事象の変化
 - [皮膚感覚](https://ja.wikipedia.org/wiki/%E7%9A%AE%E8%86%9A%E6%84%9F%E8%A6%9A)：1.3.1 知覚
 - [微分](https://ja.wikipedia.org/wiki/%E5%BE%AE%E5%88%86)：3.5.2 演算・作用素 \(関数解析学\))
@@ -1415,6 +1417,7 @@
 - [様相論理](https://ja.wikipedia.org/wiki/%E6%A7%98%E7%9B%B8%E8%AB%96%E7%90%86)：3.3.2.4 論理の拡張
 - [要約](https://ja.wikipedia.org/wiki/%E8%A6%81%E7%B4%84)：2.3.1 全体観・情報へのアクセス性
 - [要約統計量](https://ja.wikipedia.org/wiki/%E8%A6%81%E7%B4%84%E7%B5%B1%E8%A8%88%E9%87%8F)：7.3.1.1 記述統計
+- [予想 \(数学\)](https://ja.wikipedia.org/wiki/%E4%BA%88%E6%83%B3_(%E6%95%B0%E5%AD%A6))：3.4.2.1 証明論
 - [予測](https://ja.wikipedia.org/wiki/%E4%BA%88%E6%B8%AC)：6.2.1 科学的方法
 - [予測区間](https://ja.wikipedia.org/wiki/%E4%BA%88%E6%B8%AC%E5%8C%BA%E9%96%93)：7.3.1.3 推計統計学
 

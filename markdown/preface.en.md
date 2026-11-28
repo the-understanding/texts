@@ -8,7 +8,7 @@
 - Historical debates and backgrounds of each item are omitted.
 - Items dealing with concrete objects are outside the scope of this summary, though examples are provided for reference in some items.
 - The following types of items were intentionally omitted or kept as brief as possible:
-	- Most of philosophy, including metaphysics, epistemology, semiotics, philosophy of language, etc.
+	- Most of philosophy, including ontology, epistemology, semiotics, philosophy of language, analytical philosophy, etc.
 	- Politics, economics, finance, business, law, accounting, etc.
 	- Psychology, sociology, cultural anthropology, pedagogy, history, etc.
 	- Education, sports, embodiment, etc.
