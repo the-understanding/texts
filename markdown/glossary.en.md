@@ -61,6 +61,7 @@
 - [Authority](https://en.wikipedia.org/wiki/Authority): 9.4.3 Bias, Fallacy, and Sophism
 - [Autocorrelation](https://en.wikipedia.org/wiki/Autocorrelation): 7.3.1.3 Statistical Inference
 - [Automata theory](https://en.wikipedia.org/wiki/Automata_theory): 10.2.2 Computational Model
+- [Automated theorem proving](https://en.wikipedia.org/wiki/Automated_theorem_proving): 3.4.2.3 Formal Proof
 - [Autonomous agent](https://en.wikipedia.org/wiki/Autonomous_agent): 5.4 Fluctuation and Evolution
 - [Autopoiesis](https://en.wikipedia.org/wiki/Autopoiesis): 5.4 Fluctuation and Evolution
 - [Axiomatic Set Theory](https://en.wikipedia.org/wiki/Set_theory#Axiomatic_set_theory): 3.2.1 Set, 3.4.3.1 Axiomatic Set Theory
@@ -213,6 +214,7 @@
 - [Consequentialism](https://en.wikipedia.org/wiki/Consequentialism): 8.3.2 [Value \(ethics\)
 - [Consistency](https://en.wikipedia.org/wiki/Consistency): 3.4.1.2 Foundations of mathematics
 - [Constructive logic](https://en.wikipedia.org/wiki/Constructive_logic): 3.3.2.4 Extensions of Logic
+- [Constructive proof](https://en.wikipedia.org/wiki/Constructive_proof): 3.4.2.3 Formal Proof
 - [Content-control software](https://en.wikipedia.org/wiki/Content-control_software): 1.2.2.3 Transmission Efficiency
 - [Context](https://en.wikipedia.org/wiki/Context_(language_use)): 1.4 Concept, 8.2 Meaning
 - [Contingency plan](https://en.wikipedia.org/wiki/Contingency_plan): 4.3.3 Planning
@@ -242,7 +244,7 @@
 - [Cumulant](https://en.wikipedia.org/wiki/Cumulant): 7.3.1.2 Stochastic Process
 - [Cumulative distribution function](https://en.wikipedia.org/wiki/Cumulative_distribution_function): 7.3.1.2 Stochastic Process
 - [Currency](https://en.wikipedia.org/wiki/Currency): 8.3.1 Value (economics)
-- [Curry–Howard correspondence](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence): 3.4.1.2 Foundations of mathematics
+- [Curry–Howard correspondence](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence): 3.4.1.2 Foundations of mathematics, 3.4.2.3 Formal Proof
 - [Curse of dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality): 7.4.1.5 Model Selection and Complexity
 - [Custom (law)](https://en.wikipedia.org/wiki/Custom_(law)): 8.4.5 Communication, 9.2.4 Determining Priority
 - [Cybernetics](https://en.wikipedia.org/wiki/Cybernetics): 5.5 Analytical Approach
@@ -484,6 +486,7 @@
 - [Holism](https://en.wikipedia.org/wiki/Holism): 5.5 Analytical Approach
 - [Homeostasis](https://en.wikipedia.org/wiki/Homeostasis): 5.4 Fluctuation and Evolution
 - [Homoscedasticity and heteroscedasticity](https://en.wikipedia.org/wiki/Homoscedasticity_and_heteroscedasticity): 6.4.4.1 Observational error
+- [Honeycomb \(geometry\)](https://en.wikipedia.org/wiki/Honeycomb_(geometry)): 3.5.2 Operation (mathematics)
 - [House rule](https://en.wikipedia.org/wiki/House_rule): 5.6 Understanding and Operation of Systems
 - [Human error](https://en.wikipedia.org/wiki/Human_error): 6.5.3 Quality Control
 - [Humanitarian aid](https://en.wikipedia.org/wiki/Humanitarian_aid): 8.3.2 [Value \(ethics\)
@@ -1046,6 +1049,7 @@
 - [Technology management](https://en.wikipedia.org/wiki/Technology_management): 6.5.5 Maintenance and Management
 - [Template](https://en.wikipedia.org/wiki/Template): 5.2 Structure of a System
 - [Tensor](https://en.wikipedia.org/wiki/Tensor) (Note: Original link goes to Linear algebra)
+- [Tessellation](https://en.wikipedia.org/wiki/Tessellation): 3.5.2 Operation (mathematics)
 - [Tetralemma](https://en.wikipedia.org/wiki/Tetralemma): 3.2.2 Logic
 - [Text (literary theory)](https://en.wikipedia.org/wiki/Text_(literary_theory)): 8.4.2 Expressive Techniques
 - [The Strategy of Conflict](https://en.wikipedia.org/wiki/The_Strategy_of_Conflict): 7.3.4 Optimization and Strategy Models
@@ -1089,6 +1093,7 @@
 - [Turing machine](https://en.wikipedia.org/wiki/Turing_machine): 3.2.2 Logic, 10.2.2 Computational Model
 - [Type I and type II errors](https://en.wikipedia.org/wiki/Type_I_and_type_II_errors): 6.4.2 Measurement Controls, 7.3.1.3 Statistical Inference
 - [Type system](https://en.wikipedia.org/wiki/Type_system): 10.2.4 Data Structures and Databases
+- [Type theory](https://en.wikipedia.org/wiki/Type_theory): 3.4.2.3 Formal Proof
 
 - [Unanimity](https://en.wikipedia.org/wiki/Unanimity): 9.3.3 Methods of Decision/Settlement
 - [Understanding](https://en.wikipedia.org/wiki/Understanding): 9.3.1 Decision Making
