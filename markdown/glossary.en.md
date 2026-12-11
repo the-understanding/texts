@@ -151,6 +151,7 @@
 - [Change (philosophy)](https://en.wikipedia.org/wiki/Change_(philosophy)): 4.3.1 Change in Events
 - [Chaos theory](https://en.wikipedia.org/wiki/Chaos_theory): 3.4.5 Areas of mathematics (Reference), 5.6 Understanding and Operation of Systems
 - [Charisma](https://en.wikipedia.org/wiki/Charisma): 8.3.1 Value (economics)
+- [Charity \(Christian virtue\)](https://en.wikipedia.org/wiki/Charity_(Christian_virtue)): 8.3.2 Value (ethics)
 - [Chemical reaction](https://en.wikipedia.org/wiki/Chemical_reaction): 4.3.1 Change in Events
 - [Cherry picking](https://en.wikipedia.org/wiki/Cherry_picking): 9.4.3 Bias, Fallacy, and Sophism
 - [Choke point](https://en.wikipedia.org/wiki/Choke_point): 4.3.2 Operations and Procedures
@@ -621,6 +622,7 @@
 - [Mathematical optimization](https://en.wikipedia.org/wiki/Mathematical_optimization): 3.4.5 Areas of mathematics (Reference)
 - [Mathematics of paper folding](https://en.wikipedia.org/wiki/Mathematics_of_paper_folding): 3.4.5 Areas of mathematics (Reference)
 - [Matrix management](https://en.wikipedia.org/wiki/Matrix_management): 5.2 Structure of a System
+- [Matrix similarity](https://en.wikipedia.org/wiki/Matrix_similarity): 3.5.2 Operation (mathematics) and Operator (mathematics)
 - [Maximum likelihood estimation](https://en.wikipedia.org/wiki/Maximum_likelihood_estimation): 7.3.1.3 Statistical Inference
 - [May's theorem](https://en.wikipedia.org/wiki/May%27s_theorem): 9.3.3 Methods of Decision/Settlement
 - [Mean squared error](https://en.wikipedia.org/wiki/Mean_squared_error): 7.4.1.2 Indicators of Prediction Error
@@ -709,6 +711,7 @@
 - [Occam's razor](https://en.wikipedia.org/wiki/Occam%27s_razor): 7.4.1.5 Model Selection and Complexity
 - [Oligarchy](https://en.wikipedia.org/wiki/Oligarchy): 9.2.1 Formats
 - [Online machine learning](https://en.wikipedia.org/wiki/Online_machine_learning): 7.4.3 Model Improvement and Update
+- [Ontology](https://en.wikipedia.org/wiki/Ontology): 1.2.1 Existence
 - [Ontology (information science)](https://en.wikipedia.org/wiki/Ontology_(information_science)): 2.4.1 Understanding through Structuring, 10.4.1 Symbolic AI and Connectionism
 - [Open source](https://en.wikipedia.org/wiki/Open_source): 10.3.2 Software
 - [Operating system](https://en.wikipedia.org/wiki/Operating_system): 10.3.2 Software
@@ -754,6 +757,7 @@
 - [Phase space](https://en.wikipedia.org/wiki/Phase_space): 5.2 Structure of a System
 - [Phase transition](https://en.wikipedia.org/wiki/Phase_transition): 4.3.1 Change in Events, 5.4 Fluctuation and Evolution, 7.5 Examples of Applied Fields of Mathematical Models
 - [Phenomenology (philosophy)](https://en.wikipedia.org/wiki/Phenomenology_(philosophy)): 6.2.2 Empirical Research
+- [Philanthropy](https://en.wikipedia.org/wiki/Philanthropy): 8.3.2 Value (ethics)
 - [Philosophy of science](https://en.wikipedia.org/wiki/Philosophy_of_science): 6.2.1 Scientific method
 - [Phugoid](https://en.wikipedia.org/wiki/Phugoid): 5.4 Order and Stability, 5.4 Fluctuation and Evolution
 - [Physical law](https://en.wikipedia.org/wiki/Physical_law): 6.2.3 Foundation of Hypothesis Building
@@ -1050,6 +1054,7 @@
 - [Template](https://en.wikipedia.org/wiki/Template): 5.2 Structure of a System
 - [Tensor](https://en.wikipedia.org/wiki/Tensor) (Note: Original link goes to Linear algebra)
 - [Tessellation](https://en.wikipedia.org/wiki/Tessellation): 3.5.2 Operation (mathematics)
+- [Testability](https://en.wikipedia.org/wiki/Testability): 6.2.1 Scientific method
 - [Tetralemma](https://en.wikipedia.org/wiki/Tetralemma): 3.2.2 Logic
 - [Text (literary theory)](https://en.wikipedia.org/wiki/Text_(literary_theory)): 8.4.2 Expressive Techniques
 - [The Strategy of Conflict](https://en.wikipedia.org/wiki/The_Strategy_of_Conflict): 7.3.4 Optimization and Strategy Models

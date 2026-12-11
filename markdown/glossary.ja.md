@@ -216,6 +216,7 @@
 - [タプル](https://ja.wikipedia.org/wiki/%E3%82%BF%E3%83%97%E3%83%AB)：10.2.4 データ構造・データベース
 
 - [チャーチ＝チューリングのテーゼ](https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%81%EF%BC%9D%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%81%AE%E3%83%86%E3%83%BC%E3%82%BC)：10.2.2 計算モデル
+- [チャリティー](https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC)：8.3.2 倫理的価値
 - [チャンク](https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%B3%E3%82%AF)：1.3.2 認識
 - [チューリングマシン](https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9E%E3%82%B7%E3%83%B3)：3.2.2 論理学、10.2.2 計算モデル
 - [チェリー・ピッキング](https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%94%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0)：9.4.3 バイアス・誤謬・詭弁
@@ -314,6 +315,7 @@
 - [ファン](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%83%B3)：8.3.6 情緒的・文化的価値
 - [フィードバック](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%89%E3%83%90%E3%83%83%E3%82%AF)：5.3 秩序・安定、6.3.6 結果（群）Bに対する因子（群）Aの同定（参考）
 - [フィールドワーク](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%83%AF%E3%83%BC%E3%82%AF)：6.2.1 科学的方法
+- [フィランソロピー](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%A9%E3%83%B3%E3%82%BD%E3%83%AD%E3%83%94%E3%83%BC)：8.3.2 倫理的価値
 - [フィルタ \(信号処理\)](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AB%E3%82%BF_(%E4%BF%A1%E5%8F%B7%E5%87%A6%E7%90%86))：1.2.2.3 伝達効率
 - [フォークソノミー](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%BD%E3%83%8E%E3%83%9F%E3%83%BC)：2.4.3. ボトムアップ型
 - [フォーマット](https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)：1.2.3.2 情報
@@ -651,6 +653,7 @@
 - [共役](https://ja.wikipedia.org/wiki/%E5%85%B1%E5%BD%B9)：3.5.2 演算・作用素 \(関数解析学\))
 - [協力ゲーム](https://ja.wikipedia.org/wiki/%E5%8D%94%E5%8A%9B%E3%82%B2%E3%83%BC%E3%83%A0)：7.3.4 最適化・戦略モデル
 - [行列](https://ja.wikipedia.org/wiki/%E8%A1%8C%E5%88%97)：3.4.5 数学の諸分野（参考）
+- [行列の相似](https://ja.wikipedia.org/wiki/%E8%A1%8C%E5%88%97%E3%81%AE%E7%9B%B8%E4%BC%BC)：3.5.2 演算・作用素 (関数解析学)
 - [局所探索法](https://ja.wikipedia.org/wiki/%E5%B1%80%E6%89%80%E6%8E%A2%E7%B4%A2%E6%B3%95)：10.2.3 アルゴリズム
 - [極限](https://ja.wikipedia.org/wiki/%E6%A5%B5%E9%99%90)：3.5.2 演算・作用素 \(関数解析学\))
 - [極限 \(圏論\)](https://ja.wikipedia.org/wiki/%E6%A5%B5%E9%99%90_(%E5%9C%8F%E8%AB%96))：3.4.4.3 圏論
@@ -728,6 +731,7 @@
 - [現象](https://ja.wikipedia.org/wiki/%E7%8F%BE%E8%B1%A1)：1.2.1 存在
 - [現象学](https://ja.wikipedia.org/wiki/%E7%8F%BE%E8%B1%A1%E5%AD%A6)：6.2.2 実証研究
 - [検証可能性 \(科学哲学\)](https://ja.wikipedia.org/wiki/%E6%A4%9C%E8%A8%BC%E5%8F%AF%E8%83%BD%E6%80%A7_(%E7%A7%91%E5%AD%A6%E5%93%B2%E5%AD%A6))：6.2.1 科学的方法
+- [検証主義](https://ja.wikipedia.org/wiki/%E6%A4%9C%E8%A8%BC%E4%B8%BB%E7%BE%A9)：6.2.1 科学的方法
 - [健全性](https://ja.wikipedia.org/wiki/%E5%81%A5%E5%85%A8%E6%80%A7)：3.3.2.3 論証の評価
 - [限定合理性](https://ja.wikipedia.org/wiki/%E9%99%90%E5%AE%9A%E5%90%88%E7%90%86%E6%80%A7)：9.3.1 意思決定
 - [減法](https://ja.wikipedia.org/wiki/%E6%B8%9B%E6%B3%95)：3.5.2 演算・作用素 \(関数解析学\))
@@ -1083,6 +1087,7 @@
 - [素朴集合論](https://ja.wikipedia.org/wiki/%E7%B4%A0%E6%9C%B4%E9%9B%86%E5%90%88%E8%AB%96)：3.2.1 集合
 - [存在](https://ja.wikipedia.org/wiki/%E5%AD%98%E5%9C%A8)：1.2.1 存在
 - [存在命題](https://ja.wikipedia.org/wiki/%E5%AD%98%E5%9C%A8%E5%91%BD%E9%A1%8C)：3.2.2 論理学
+- [存在論](https://ja.wikipedia.org/wiki/%E5%AD%98%E5%9C%A8%E8%AB%96)：1.2.1 存在
 - [損失関数](https://ja.wikipedia.org/wiki/%E6%90%8D%E5%A4%B1%E9%96%A2%E6%95%B0)：7.4.1.4 類似度・情報量に基づく指標
 
 - [体 \(数学\)](https://ja.wikipedia.org/wiki/%E4%BD%93_(%E6%95%B0%E5%AD%A6))：3.4.4.2 集合の代数学
